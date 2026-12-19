@@ -43,7 +43,7 @@ The installer copies the skill (without `evals/`) into `~/.claude/skills/fullsta
 
 - Personal (all projects): `~/.claude/skills/fullstack-audit/` (or the `skills/` folder of your Claude config directory if you set `CLAUDE_CONFIG_DIR`)
 - One project only: `<project>/.claude/skills/fullstack-audit/`
-- Claude.ai: upload `fullstack-audit.skill` under Settings → Capabilities → Skills, if your plan allows it
+- Claude.ai: download `fullstack-audit.skill` from the [latest release](https://github.com/Kuldeeep18/fullstack-audit-skill/releases/latest) and upload it under Settings → Capabilities → Skills, if your plan allows it
 
 ## Use
 
